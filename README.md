@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors
 
-[![make.fun badge](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![make.fun rank](https://make.fun/rank/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg?repo=rma-wav/elevator-20261223)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
-[![make.fun reward](https://make.fun/reward/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg?repo=rma-wav/elevator-20261223)](https://make.fun/competitions/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/rma-wav/elevator-20261223/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/rma-wav/elevator-20261223/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
 Entry for the make.fun competition `u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83`:
 exactly one line of English (at most 160 characters), in the elevator's own
